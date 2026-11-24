@@ -2,7 +2,6 @@
 #include <fstream>
 #include <string>
 using namespace std;
-
 int main()
 {
     string fullName;
@@ -24,15 +23,15 @@ int main()
     if (!myfile.is_open())
     {
         cout << "Error, file is not opened";
-        return 1;
     }
+    else
+    {
+        myfile << "Full Name: " << fullName << endl;
+        myfile << "ID: " << id << endl;
+        myfile << "Grade: " << grade << endl;
 
-    myfile << "Full Name: " << fullName << endl;
-    myfile << "ID: " << id << endl;
-    myfile << "Grade: " << grade << endl;
-
-    myfile.close();
-
-    cout << "Data saved successfully in Students.txt";
+        myfile.close();
+        cout << "Data is saved in Students.txt";
+    }
     return 0;
 }

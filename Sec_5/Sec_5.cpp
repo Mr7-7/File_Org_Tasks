@@ -9,7 +9,7 @@ int main()
     float grade;
     char choice = 'y';
 
-    ofstream file("students.txt", ios::app);
+    ofstream myfile("students.txt", ios::app);
 
     while (choice == 'y')
     {
@@ -22,13 +22,12 @@ int main()
         cout << "Enter Grade: ";
         cin >> grade;
 
-        file << name << ", " << id << ", " << grade << " $" << endl;
+        myfile << name << ", " << id << ", " << grade << " " << endl;
 
-        cout << "Add more records? (y/n): ";
-        cin >> choice;
+       
         cin.ignore();
     }
 
-    file.close();
+    myfile.close();
     return 0;
 }

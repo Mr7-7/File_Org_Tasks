@@ -3,7 +3,8 @@
 #include <string>
 using namespace std;
 
-int main(){
+int main()
+{
     ofstream out("welcome.txt");
     out << "Hello Everybody";
 
